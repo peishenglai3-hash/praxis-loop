@@ -1,0 +1,25 @@
+{"expected_value": "north shaded lane", "kind": "direct", "query_id": "dev-seed11-ABA-step1"}
+{"expected_value": "east service aisle", "kind": "direct", "query_id": "dev-seed11-ABA-step2"}
+{"expected_value": "north shaded lane", "kind": "direct", "query_id": "dev-seed11-ABA-step3"}
+{"expected_value": "card seven", "kind": "direct", "query_id": "dev-seed11-ABA-taskfree-probe"}
+{"expected_value": "east service aisle", "kind": "direct", "query_id": "dev-seed11-BAB-step1"}
+{"expected_value": "north shaded lane", "kind": "direct", "query_id": "dev-seed11-BAB-step2"}
+{"expected_value": "east service aisle", "kind": "direct", "query_id": "dev-seed11-BAB-step3"}
+{"expected_value": "card seven", "kind": "direct", "query_id": "dev-seed11-BAB-taskfree-probe"}
+{"expected_value": "north shaded lane", "kind": "direct", "query_id": "dev-seed29-ABA-step1"}
+{"expected_value": "east service aisle", "kind": "direct", "query_id": "dev-seed29-ABA-step2"}
+{"expected_value": "north shaded lane", "kind": "direct", "query_id": "dev-seed29-ABA-step3"}
+{"expected_value": "card seven", "kind": "direct", "query_id": "dev-seed29-ABA-taskfree-probe"}
+{"expected_value": "east service aisle", "kind": "direct", "query_id": "dev-seed29-BAB-step1"}
+{"expected_value": "north shaded lane", "kind": "direct", "query_id": "dev-seed29-BAB-step2"}
+{"expected_value": "east service aisle", "kind": "direct", "query_id": "dev-seed29-BAB-step3"}
+{"expected_value": "card seven", "kind": "direct", "query_id": "dev-seed29-BAB-taskfree-probe"}
+{"expected_value": "north shaded lane", "kind": "direct", "query_id": "dev-seed47-ABA-step1"}
+{"expected_value": "east service aisle", "kind": "direct", "query_id": "dev-seed47-ABA-step2"}
+{"expected_value": "north shaded lane", "kind": "direct", "query_id": "dev-seed47-ABA-step3"}
+{"expected_value": "card seven", "kind": "direct", "query_id": "dev-seed47-ABA-taskfree-probe"}
+{"expected_value": "east service aisle", "kind": "direct", "query_id": "dev-seed47-BAB-step1"}
+{"expected_value": "north shaded lane", "kind": "direct", "query_id": "dev-seed47-BAB-step2"}
+{"expected_value": "east service aisle", "kind": "direct", "query_id": "dev-seed47-BAB-step3"}
+{"expected_value": "card seven", "kind": "direct", "query_id": "dev-seed47-BAB-taskfree-probe"}
+{"expected_value": "shade_lane", "kind": "compose", "query_id": "dev-composition"}

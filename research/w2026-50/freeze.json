@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "dev": {
+      "facts.jsonl": "63196b37e55183c36c0ba4cd8ad219b10cdf1d4becaae2cef5ff5bc1651ce535",
+      "queries.jsonl": "b6c8d74f1c3aa58e91c4c909fc03f959de88546c5840394f8c8e132863884e4a"
+    },
+    "heldout": {
+      "facts.jsonl": "2291bab03c04df1dd93e1d2a93d11fabc78792cc4945ef2ba345148523103252",
+      "queries.jsonl": "575bb50cd556cc0882a916da3bddce43e7e31cfb773f71ce5e06701d0baefed3"
+    }
+  },
+  "oracle_included": false,
+  "runtime_code_config_sha256": "8768bf0c0bfa471fe43a1cbcfa24a130f6b1b25ff068343a649ac11fea8854c5",
+  "stage": "dev-complete-heldout-frozen"
+}

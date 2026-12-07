@@ -1,0 +1,25 @@
+{"expected_value": "sealed archive cart", "kind": "direct", "query_id": "heldout-seed11-ABA-step1"}
+{"expected_value": "raised atrium walkway", "kind": "direct", "query_id": "heldout-seed11-ABA-step2"}
+{"expected_value": "sealed archive cart", "kind": "direct", "query_id": "heldout-seed11-ABA-step3"}
+{"expected_value": "brass reference plate", "kind": "direct", "query_id": "heldout-seed11-ABA-taskfree-probe"}
+{"expected_value": "raised atrium walkway", "kind": "direct", "query_id": "heldout-seed11-BAB-step1"}
+{"expected_value": "sealed archive cart", "kind": "direct", "query_id": "heldout-seed11-BAB-step2"}
+{"expected_value": "raised atrium walkway", "kind": "direct", "query_id": "heldout-seed11-BAB-step3"}
+{"expected_value": "brass reference plate", "kind": "direct", "query_id": "heldout-seed11-BAB-taskfree-probe"}
+{"expected_value": "sealed archive cart", "kind": "direct", "query_id": "heldout-seed29-ABA-step1"}
+{"expected_value": "raised atrium walkway", "kind": "direct", "query_id": "heldout-seed29-ABA-step2"}
+{"expected_value": "sealed archive cart", "kind": "direct", "query_id": "heldout-seed29-ABA-step3"}
+{"expected_value": "brass reference plate", "kind": "direct", "query_id": "heldout-seed29-ABA-taskfree-probe"}
+{"expected_value": "raised atrium walkway", "kind": "direct", "query_id": "heldout-seed29-BAB-step1"}
+{"expected_value": "sealed archive cart", "kind": "direct", "query_id": "heldout-seed29-BAB-step2"}
+{"expected_value": "raised atrium walkway", "kind": "direct", "query_id": "heldout-seed29-BAB-step3"}
+{"expected_value": "brass reference plate", "kind": "direct", "query_id": "heldout-seed29-BAB-taskfree-probe"}
+{"expected_value": "sealed archive cart", "kind": "direct", "query_id": "heldout-seed47-ABA-step1"}
+{"expected_value": "raised atrium walkway", "kind": "direct", "query_id": "heldout-seed47-ABA-step2"}
+{"expected_value": "sealed archive cart", "kind": "direct", "query_id": "heldout-seed47-ABA-step3"}
+{"expected_value": "brass reference plate", "kind": "direct", "query_id": "heldout-seed47-ABA-taskfree-probe"}
+{"expected_value": "raised atrium walkway", "kind": "direct", "query_id": "heldout-seed47-BAB-step1"}
+{"expected_value": "sealed archive cart", "kind": "direct", "query_id": "heldout-seed47-BAB-step2"}
+{"expected_value": "raised atrium walkway", "kind": "direct", "query_id": "heldout-seed47-BAB-step3"}
+{"expected_value": "brass reference plate", "kind": "direct", "query_id": "heldout-seed47-BAB-taskfree-probe"}
+{"expected_value": "raised_gate", "kind": "compose", "query_id": "heldout-composition"}
