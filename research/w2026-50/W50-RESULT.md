@@ -72,7 +72,7 @@ Wall-clock nanoseconds are recorded in JSON but are host-noisy and not treated a
 
 ## GitHub sync and rollback
 
-The artifact is to be synced as a separate research-only branch in the existing Praxis Loop repository. No product files, open PRs, tags, or release refs are changed. The branch is not merged. Removal of the research branch or reverting its single commit is the rollback path; the source repositories remain unchanged.
+The artifact has been synced to the separate research-only branch `codex/w50-e01-synthetic-results` in the existing Praxis Loop repository. No product files, open PRs, tags, or release refs are changed. The branch is not merged. Removal of the research branch or reverting its single commit is the rollback path; the source repositories remain unchanged.
 
 ## Next action
 
