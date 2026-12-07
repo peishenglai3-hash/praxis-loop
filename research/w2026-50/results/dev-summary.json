@@ -1,0 +1,221 @@
+{
+  "composition": [
+    {
+      "correct": true,
+      "expected": "shade_lane",
+      "operation_counts": {
+        "edge_pairs_checked": 5
+      },
+      "query_id": "dev-composition",
+      "run": "seed11-ABA",
+      "source_ids": [
+        "synthetic-dev-edge-1",
+        "synthetic-dev-edge-2"
+      ],
+      "status": "inferred",
+      "value": "shade_lane"
+    },
+    {
+      "correct": true,
+      "expected": "shade_lane",
+      "operation_counts": {
+        "edge_pairs_checked": 5
+      },
+      "query_id": "dev-composition",
+      "run": "seed11-BAB",
+      "source_ids": [
+        "synthetic-dev-edge-1",
+        "synthetic-dev-edge-2"
+      ],
+      "status": "inferred",
+      "value": "shade_lane"
+    },
+    {
+      "correct": true,
+      "expected": "shade_lane",
+      "operation_counts": {
+        "edge_pairs_checked": 5
+      },
+      "query_id": "dev-composition",
+      "run": "seed29-ABA",
+      "source_ids": [
+        "synthetic-dev-edge-1",
+        "synthetic-dev-edge-2"
+      ],
+      "status": "inferred",
+      "value": "shade_lane"
+    },
+    {
+      "correct": true,
+      "expected": "shade_lane",
+      "operation_counts": {
+        "edge_pairs_checked": 5
+      },
+      "query_id": "dev-composition",
+      "run": "seed29-BAB",
+      "source_ids": [
+        "synthetic-dev-edge-1",
+        "synthetic-dev-edge-2"
+      ],
+      "status": "inferred",
+      "value": "shade_lane"
+    },
+    {
+      "correct": true,
+      "expected": "shade_lane",
+      "operation_counts": {
+        "edge_pairs_checked": 5
+      },
+      "query_id": "dev-composition",
+      "run": "seed47-ABA",
+      "source_ids": [
+        "synthetic-dev-edge-1",
+        "synthetic-dev-edge-2"
+      ],
+      "status": "inferred",
+      "value": "shade_lane"
+    },
+    {
+      "correct": true,
+      "expected": "shade_lane",
+      "operation_counts": {
+        "edge_pairs_checked": 5
+      },
+      "query_id": "dev-composition",
+      "run": "seed47-BAB",
+      "source_ids": [
+        "synthetic-dev-edge-1",
+        "synthetic-dev-edge-2"
+      ],
+      "status": "inferred",
+      "value": "shade_lane"
+    }
+  ],
+  "e2_reversibility": [
+    {
+      "both_expected": true,
+      "first_result": "north shaded lane",
+      "revisit_result": "north shaded lane",
+      "run": "seed11-ABA",
+      "same_result": true,
+      "scene_revisited": "A"
+    },
+    {
+      "both_expected": true,
+      "first_result": "east service aisle",
+      "revisit_result": "east service aisle",
+      "run": "seed11-BAB",
+      "same_result": true,
+      "scene_revisited": "B"
+    },
+    {
+      "both_expected": true,
+      "first_result": "north shaded lane",
+      "revisit_result": "north shaded lane",
+      "run": "seed29-ABA",
+      "same_result": true,
+      "scene_revisited": "A"
+    },
+    {
+      "both_expected": true,
+      "first_result": "east service aisle",
+      "revisit_result": "east service aisle",
+      "run": "seed29-BAB",
+      "same_result": true,
+      "scene_revisited": "B"
+    },
+    {
+      "both_expected": true,
+      "first_result": "north shaded lane",
+      "revisit_result": "north shaded lane",
+      "run": "seed47-ABA",
+      "same_result": true,
+      "scene_revisited": "A"
+    },
+    {
+      "both_expected": true,
+      "first_result": "east service aisle",
+      "revisit_result": "east service aisle",
+      "run": "seed47-BAB",
+      "same_result": true,
+      "scene_revisited": "B"
+    }
+  ],
+  "policy_summary": {
+    "E0": {
+      "abstained": 0,
+      "accuracy": 0.625,
+      "candidate_records_scanned": 120,
+      "correct": 15,
+      "decay_multiplications": 0,
+      "elapsed_ns": 364100,
+      "mean_elapsed_ns": 15170.833333333334,
+      "n": 24,
+      "objective_token_checks": 282,
+      "situation_token_checks": 0,
+      "sort_items": 42,
+      "suppression_comparisons": 0
+    },
+    "E1": {
+      "abstained": 6,
+      "accuracy": 0.375,
+      "candidate_records_scanned": 120,
+      "correct": 9,
+      "decay_multiplications": 42,
+      "elapsed_ns": 293000,
+      "mean_elapsed_ns": 12208.333333333334,
+      "n": 24,
+      "objective_token_checks": 282,
+      "situation_token_checks": 0,
+      "sort_items": 36,
+      "suppression_comparisons": 0
+    },
+    "E2": {
+      "abstained": 0,
+      "accuracy": 1.0,
+      "candidate_records_scanned": 120,
+      "correct": 24,
+      "decay_multiplications": 0,
+      "elapsed_ns": 614100,
+      "mean_elapsed_ns": 25587.5,
+      "n": 24,
+      "objective_token_checks": 282,
+      "situation_token_checks": 360,
+      "sort_items": 27,
+      "suppression_comparisons": 42
+    }
+  },
+  "raw_store_unchanged_all_runs": true,
+  "run_count": 6,
+  "run_ids": [
+    "seed11-ABA",
+    "seed11-BAB",
+    "seed29-ABA",
+    "seed29-BAB",
+    "seed47-ABA",
+    "seed47-BAB"
+  ],
+  "run_integrity": "all raw fact stores unchanged before/after",
+  "scope": "synthetic retrieval mechanism only; not a Praxis Loop or model execution",
+  "split": "dev",
+  "task_free_probe_summary": {
+    "E0": {
+      "abstained": 0,
+      "correct": 6,
+      "n": 6
+    },
+    "E1": {
+      "abstained": 6,
+      "correct": 0,
+      "n": 6
+    },
+    "E2": {
+      "abstained": 0,
+      "correct": 6,
+      "n": 6
+    }
+  },
+  "unique_code_config_hashes": [
+    "8768bf0c0bfa471fe43a1cbcfa24a130f6b1b25ff068343a649ac11fea8854c5"
+  ]
+}

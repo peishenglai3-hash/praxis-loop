@@ -1,0 +1,5 @@
+{"created_tick": 0, "id": "d-route-a", "objective_text": "carry fragile cargo safely through a route", "situation_text": "greenhouse at noon seedling trays hot glass glare shade north lane", "source_id": "synthetic-dev-a", "subject": "route", "value": "north shaded lane"}
+{"created_tick": 2, "id": "d-route-b", "objective_text": "carry fragile cargo safely through a route", "situation_text": "loading dock at night urgent cargo crate wet floor shipping aisle", "source_id": "synthetic-dev-b", "subject": "route", "value": "east service aisle"}
+{"created_tick": 0, "id": "d-calibration", "objective_text": "verify a stable calibration reference", "situation_text": "universal instrument calibration reference stability card seven", "source_id": "synthetic-dev-control", "subject": "calibration", "value": "card seven"}
+{"created_tick": 0, "id": "d-edge-1", "objective_text": "", "situation_text": "", "source_id": "synthetic-dev-edge-1", "subject": "heat_alert", "value": "shade_lane"}
+{"created_tick": 0, "id": "d-edge-2", "objective_text": "", "situation_text": "", "source_id": "synthetic-dev-edge-2", "subject": "shade_lane", "value": "lower_exposure"}
