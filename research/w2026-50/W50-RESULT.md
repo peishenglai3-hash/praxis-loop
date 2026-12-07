@@ -32,14 +32,14 @@ Separate known debts remain open: Habitat recovery stays `INCOMPLETE_RECOVERY/HO
 - Dev and heldout use different vocabulary and scenarios. Three deterministic paraphrase selectors (`11`, `29`, `47`) each run two mirrored schedules: `A-B-A` and `B-A-B`.
 - Per run: three context-switch tasks, then a simulated 91-tick task-free interval with zero queries and zero writes, then a stable-control probe.
 - E0: objective-text overlap with insertion-order ties. E1: same score with 48-tick linear age decay. E2: per-query, reversible situation-text suppression. E3: exact two-hop symbolic composition with source provenance.
-- The prediction process reads only `inputs/<split>/facts.jsonl` and `queries.jsonl`; the evaluator joins outputs against `oracle/<split>.jsonl` afterward. The freeze manifest records code/config and facts/query hashes and the runner checks them before each run.
+- The prediction process reads only `inputs/<split>/facts.jsonl` and `queries.jsonl`; the evaluator joins outputs against `oracle/<split>.jsonl` afterward. The freeze manifest records code/config and facts/query hashes and the runner checks them before each heldout run.
 - One unit suite has four contract checks: deterministic tie break, reversible suppression, immutable-store long-idle decay, and source-grounded two-hop inference.
 
 This is a small mechanism probe. It is not a statistical generalization study, an LLM test, an online-learning test, a months-long memory test, or a Praxis Loop evaluation. Repeated runs share the same small corpus; seeds only select among three fixed paraphrases.
 
 ## Results
 
-Each split has six runs, 24 direct/control predictions per policy, plus six repeated composition checks. The expected answers are evaluator-only. The same frozen runtime/config hash was used for both splits: `1cd4885864b147769dd38aedc05ee43441acc0472d09eabe17c98aa750c0c2f0`.
+Each split has six runs, 24 direct/control predictions per policy, plus six repeated composition checks. The expected answers are evaluator-only. The same frozen runtime/config hash was used for both splits: `8768bf0c0bfa471fe43a1cbcfa24a130f6b1b25ff068343a649ac11fea8854c5`.
 
 | Split | E0 | E1 | E2 | E2 revisit stable | E3 two-hop |
 |---|---:|---:|---:|---:|---:|
