@@ -1,0 +1,38 @@
+{
+  "dev_attestation": {
+    "replay_verified": true,
+    "run_sha256": "5bafb7de5228bc2a54eec7a8022688c5a3454ec7d8dfff23775c591b2cedfeda",
+    "summary_sha256": "1b2073560a2d42746e4f3462c3851d25faea41d824266ae5dd6f26b63eedd5b3"
+  },
+  "file_hashes": {
+    "build_e02_data.py": "c9d0636b0265bc467a50dc28c6a53b865b9760d052ed3441d5561ae2bf685795",
+    "e02.py": "e9238670cbc542bc54a9e59b981713a92a8628ae7bee14249bddc1ebe061c1d2",
+    "evaluate_e02.py": "7790298928da75769b9c877340fe92cdc33a29f04ca0c0bc981931f1265453d0",
+    "freeze_e02.py": "404ff67827ba75d2224924a11889ef0a81b371992ebeab77bef96afd83849939",
+    "inputs/e02/config.json": "c2ba321fc2cd7fe4a79653a278e520c050f6e46601f9f2e4a25b4fd9d49c3232",
+    "inputs/e02/dev.jsonl": "383acbf0a700cd9425d54aa0fc75abc81fe2c73d989c06230bf1fbf6a71f7b80",
+    "inputs/e02/heldout.jsonl": "1c11345bdb8e3b3ec9a032684585e159543cb6192a2c96eebc282f07141395d7",
+    "oracle/e02/dev.jsonl": "3e4e6ec6169fc260e9526c80b1ca6386180cc8623ac48768643b4c8d3fba8844",
+    "oracle/e02/heldout.jsonl": "70d36ea6f2b7b19c4a6fb1cf029186e895b05ae2561a024c8924bf421723a6f2",
+    "results/e02/dev-ledger.jsonl": "f49095d69c4e8ba2c9c37e29dd895225fa0b5a4f49539d9856695d5128533bc7",
+    "results/e02/dev-states.json": "c1061d25555a0f093b0e620aa1df9f7d4d6b6afa6e8428c8242f7d6f4d161cd2",
+    "results/e02/dev-summary.json": "1b2073560a2d42746e4f3462c3851d25faea41d824266ae5dd6f26b63eedd5b3",
+    "results/e02/dev.jsonl": "5bafb7de5228bc2a54eec7a8022688c5a3454ec7d8dfff23775c591b2cedfeda",
+    "run_e02.py": "a64809516e6356dc5e16966bf52e6c25a44869c2ca065ced1a22bbb82dbbeda9",
+    "test_e02.py": "28193e66904db3a70694b505cf119ecb92bb3234ed65ffb3e5c6800574b79828",
+    "verify_e02_replay.py": "524affea450a0c2d5f128c3c382f40814c22a7a58e8e2ce4af298bafce8cb282"
+  },
+  "heldout_seed_ids": [
+    "heldout-harbor-cycle",
+    "heldout-stale-feedback",
+    "heldout-low-confidence",
+    "heldout-concurrent-conflict"
+  ],
+  "model_calls": 0,
+  "oracle_access": "evaluator-only; runner never opens oracle files",
+  "os_sandbox": false,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python_version": "3.11.15",
+  "schema": "PX-W50.1-E02-FREEZE-v1",
+  "stage": "dev-evaluated-heldout-frozen"
+}

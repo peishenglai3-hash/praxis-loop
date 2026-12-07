@@ -1,0 +1,102 @@
+{
+  "candidate_checks": 6,
+  "candidate_checks_cap": 8,
+  "execution_mode": "synchronous_simulated_windows",
+  "generation_ops_cap": 256,
+  "global_candidate_space": "derived from E02 relation ledger and graph facts within each independent strategy window",
+  "idle_clock": {
+    "basis": "latest E02 feedback available_at; no external feedback arrives during the virtual idle window",
+    "last_external_activity_tick": 3,
+    "logical_now_tick": 94,
+    "opened": true,
+    "steps_executed": 91,
+    "trigger_checks": 91
+  },
+  "logical_idle_gap_ticks": 91,
+  "model_calls": 0,
+  "oracle_opened": false,
+  "per_window_check_cap": 2,
+  "plasticity_proposal": {
+    "evaluated_policy_unchanged": true,
+    "ledger": [],
+    "reason": "T1 queue overflow is a bounded scheduler-cap signal; no predeclared evidence links it to C novelty ranking, and no independent rule-evaluation task is available.",
+    "status": "NO_ACTION",
+    "used_in_decision": false
+  },
+  "run": {
+    "e02_ledger_sha256": "00eb434b160abed5066280f9160a9ed974362bf031c07612355f1e4dc2df6989",
+    "evaluated_rule_state": {
+      "C": {
+        "novelty_weight": 0.65,
+        "version": 0
+      }
+    },
+    "evaluated_rule_state_hash": "5dc8084ee46cbb91f402f897bdf9e245b980e8632b468cdb4837de89932a6c01",
+    "execution_mode": "synchronous_simulated_windows",
+    "idle_clock_basis": "latest E02 feedback available_at; no external feedback arrives during the virtual idle window",
+    "idle_clock_steps": 91,
+    "idle_gap_ticks": 91,
+    "input_sha256": "3b922350d2d7e28b641cc4a3bdde4bc279a6a96d24923eb0808436fdfb04745d",
+    "last_external_activity_tick": 3,
+    "logical_now_tick": 94,
+    "max_checks_per_window": 2,
+    "max_generation_ops_per_window": 48,
+    "max_total_checks": 8,
+    "max_total_generation_ops": 256,
+    "model_calls": 0,
+    "oracle_opened": false,
+    "plasticity_proposal_applied_to_evaluated_rules": false,
+    "python_version": "3.11.15",
+    "remaining_check_budget": 2,
+    "remaining_generation_budget": 115,
+    "runner_sha256": "46ab4bb24f46f8d4f1f8f086fa4a3cb8fde09491e639b314e74deee5f5c45638",
+    "scheduler_sha256": "25bc4bb18d3828ae631f17a113959da61dad46c6bec210d1ad9c22c1d53675a6",
+    "source_catalog_size": 31,
+    "source_e02_ledger_rows": 8,
+    "split": "heldout",
+    "total_checks_executed": 6,
+    "total_generation_ops": 141
+  },
+  "scope": "bounded deterministic scheduler prototype; each strategy is an isolated counterfactual window over a frozen E02 history; C advances one virtual tick and checks the idle trigger per step, then generates candidates only after the threshold; candidate correctness and real background computation remain untested",
+  "source_provenance_complete": true,
+  "split": "heldout",
+  "total_generation_ops": 141,
+  "windows": {
+    "B": {
+      "candidate_kinds": {
+        "concurrent_relation_conflict": 1
+      },
+      "checks_executed": 1,
+      "generation_ops": 29,
+      "queue_size": 1,
+      "trigger": "same_context_same_time_opposing_claims"
+    },
+    "C": {
+      "candidate_kinds": {
+        "two_hop_chain": 2
+      },
+      "checks_executed": 2,
+      "generation_ops": 32,
+      "queue_size": 3,
+      "trigger": "logical_idle_gap_elapsed"
+    },
+    "T0": {
+      "candidate_kinds": {
+        "two_hop_chain": 1
+      },
+      "checks_executed": 1,
+      "generation_ops": 32,
+      "queue_size": 1,
+      "trigger": "external_task_arrived"
+    },
+    "T1": {
+      "candidate_kinds": {
+        "two_hop_chain": 2
+      },
+      "checks_executed": 2,
+      "generation_ops": 48,
+      "queue_size": 3,
+      "trigger": "fixed_order_idle_scan"
+    }
+  }
+}

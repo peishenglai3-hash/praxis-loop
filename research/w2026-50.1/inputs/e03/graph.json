@@ -1,0 +1,96 @@
+{
+  "edges": [
+    {
+      "edge_id": "edge-orchard-canal",
+      "normal_support": 0.8,
+      "predicate": "leads_to",
+      "source": "orchard",
+      "source_id": "map-orchard-1",
+      "target": "canal"
+    },
+    {
+      "edge_id": "edge-canal-lab",
+      "normal_support": 0.8,
+      "predicate": "leads_to",
+      "source": "canal",
+      "source_id": "map-canal-2",
+      "target": "lab"
+    },
+    {
+      "edge_id": "edge-lab-depot",
+      "normal_support": 0.62,
+      "predicate": "leads_to",
+      "source": "lab",
+      "source_id": "map-lab-3",
+      "target": "depot"
+    },
+    {
+      "edge_id": "edge-gallery-canal",
+      "normal_support": 0.2,
+      "predicate": "leads_to",
+      "source": "gallery",
+      "source_id": "map-gallery-4",
+      "target": "canal"
+    },
+    {
+      "edge_id": "edge-dock-canal",
+      "normal_support": 0.52,
+      "predicate": "leads_to",
+      "source": "dock",
+      "source_id": "map-dock-5",
+      "target": "canal"
+    },
+    {
+      "edge_id": "edge-yard-gallery",
+      "normal_support": 0.36,
+      "predicate": "leads_to",
+      "source": "yard",
+      "source_id": "map-yard-6",
+      "target": "gallery"
+    },
+    {
+      "edge_id": "edge-canal-storage",
+      "normal_support": 0.4,
+      "predicate": "leads_to",
+      "source": "canal",
+      "source_id": "map-storage-7",
+      "target": "storage"
+    },
+    {
+      "edge_id": "edge-gallery-lab-known",
+      "normal_support": 0.4,
+      "predicate": "leads_to",
+      "source": "gallery",
+      "source_id": "map-gallery-lab-8",
+      "target": "lab"
+    }
+  ],
+  "execution_mode": "synchronous_simulated_windows",
+  "idle_clock_basis": "latest E02 feedback available_at; no external feedback arrives during the virtual idle window",
+  "idle_gap_ticks": 91,
+  "initial_rules": {
+    "C": {
+      "novelty_weight": 0.65,
+      "version": 0
+    }
+  },
+  "max_checks_per_window": 2,
+  "max_conflict_pair_comparisons_per_window": 8,
+  "max_edge_pair_visits_per_generation_window": 24,
+  "max_edges_per_window": 16,
+  "max_generation_ops_per_window": 48,
+  "max_idle_clock_steps": 100,
+  "max_ledger_claims_per_conflict_window": 16,
+  "max_ledger_rows_per_conflict_window": 16,
+  "max_resolution_checks_per_window": 16,
+  "max_total_checks": 8,
+  "max_total_generation_ops": 256,
+  "schema": "PX-W50.1-E03-GRAPH-v1",
+  "task": {
+    "from": "orchard",
+    "task_id": "external-transfer-question",
+    "text": "does the orchard connect to the instrument lab?",
+    "to": "lab",
+    "trigger": "external task arrived"
+  }
+}

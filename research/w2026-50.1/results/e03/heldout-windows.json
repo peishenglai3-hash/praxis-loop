@@ -1,0 +1,125 @@
+{
+  "plasticity_proposal": {
+    "evaluated_rules_unchanged": true,
+    "reason": "T1 queue overflow is a bounded scheduler-cap signal; no predeclared evidence links it to C novelty ranking, and no independent rule-evaluation task is available.",
+    "shadow_rules": {
+      "C": {
+        "novelty_weight": 0.65,
+        "version": 0
+      }
+    },
+    "status": "NO_ACTION",
+    "used_in_decision": false
+  },
+  "windows": [
+    {
+      "checks_executed": 1,
+      "diagnostics": {
+        "chain_generation": {
+          "candidate_chains_generated": 3,
+          "edge_index_records": 8,
+          "edge_pair_visits": 24,
+          "generation_ops": 32,
+          "generation_truncated": 1,
+          "index_build_truncated": 0
+        }
+      },
+      "generation_ops": 32,
+      "queue_overflow": false,
+      "queue_size": 1,
+      "strategy": "T0",
+      "window_id": "T0-window"
+    },
+    {
+      "checks_executed": 2,
+      "diagnostics": {
+        "chain_generation": {
+          "candidate_chains_generated": 3,
+          "edge_index_records": 8,
+          "edge_pair_visits": 24,
+          "generation_ops": 32,
+          "generation_truncated": 1,
+          "index_build_truncated": 0
+        },
+        "conflict_generation": {
+          "accepted_relation_claims_examined": 6,
+          "candidate_conflicts": 0,
+          "claim_budget_truncated": 0,
+          "claims_not_in_conflict_candidate": 6,
+          "conflict_pair_comparisons": 0,
+          "generation_ops": 16,
+          "ledger_row_budget_truncated": 0,
+          "ledger_rows_scanned": 4,
+          "operation_budget_truncated": 1,
+          "pair_budget_truncated": 0,
+          "relation_change_records_scanned": 6,
+          "resolution_budget_truncated": 0,
+          "resolution_event_checks": 0,
+          "resolution_ids_scanned": 0,
+          "resolved_conflict_pairs": 0,
+          "same_time_conflicting_pairs": 0
+        }
+      },
+      "generation_ops": 48,
+      "queue_overflow": true,
+      "queue_size": 3,
+      "strategy": "T1",
+      "window_id": "T1-window"
+    },
+    {
+      "checks_executed": 1,
+      "diagnostics": {
+        "conflict_generation": {
+          "accepted_relation_claims_examined": 10,
+          "candidate_conflicts": 1,
+          "claim_budget_truncated": 0,
+          "claims_not_in_conflict_candidate": 8,
+          "conflict_pair_comparisons": 1,
+          "generation_ops": 29,
+          "ledger_row_budget_truncated": 0,
+          "ledger_rows_scanned": 8,
+          "operation_budget_truncated": 0,
+          "pair_budget_truncated": 0,
+          "relation_change_records_scanned": 10,
+          "resolution_budget_truncated": 0,
+          "resolution_event_checks": 0,
+          "resolution_ids_scanned": 0,
+          "resolved_conflict_pairs": 0,
+          "same_time_conflicting_pairs": 1
+        }
+      },
+      "generation_ops": 29,
+      "queue_overflow": false,
+      "queue_size": 1,
+      "strategy": "B",
+      "window_id": "B-window"
+    },
+    {
+      "checks_executed": 2,
+      "diagnostics": {
+        "chain_generation": {
+          "candidate_chains_generated": 3,
+          "edge_index_records": 8,
+          "edge_pair_visits": 24,
+          "generation_ops": 32,
+          "generation_truncated": 1,
+          "index_build_truncated": 0
+        },
+        "idle_trigger": {
+          "candidate_generation_started_after_trigger": true,
+          "clock_steps": 91,
+          "idle_gap_ticks": 91,
+          "last_external_activity_tick": 3,
+          "logical_now_tick": 94,
+          "opened": true,
+          "trigger_checks": 91
+        }
+      },
+      "generation_ops": 32,
+      "queue_overflow": true,
+      "queue_size": 3,
+      "strategy": "C",
+      "window_id": "C-window"
+    }
+  ]
+}

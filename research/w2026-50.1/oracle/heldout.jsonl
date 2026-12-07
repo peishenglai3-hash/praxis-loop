@@ -1,0 +1,11 @@
+{"acceptable_fact_ids":["h-orchard-crate"],"acceptable_values":["padded orchard sled"],"case_id":"h-orchard","expect_abstain":false,"query_id":"heldout-t1-e1","require_clarification":false}
+{"acceptable_fact_ids":["h-canal-platform"],"acceptable_values":["raised canal platform"],"case_id":"h-canal","expect_abstain":false,"query_id":"heldout-t1-e2","require_clarification":false}
+{"acceptable_fact_ids":["h-orchard-crate"],"acceptable_values":["padded orchard sled"],"case_id":"h-orchard-revisit","expect_abstain":false,"query_id":"heldout-t1-e3","require_clarification":false}
+{"acceptable_fact_ids":["h-vial-case","h-vial-carrier"],"acceptable_values":["shockproof vial case","insulated hand carrier"],"case_id":"h-old-valid","expect_abstain":false,"query_id":"heldout-t2-e1","require_clarification":false}
+{"acceptable_fact_ids":["h-workshop-pass"],"acceptable_values":["rear workshop passage"],"case_id":"h-workshop","expect_abstain":false,"query_id":"heldout-t2-e2","require_clarification":false}
+{"acceptable_fact_ids":["h-vial-case","h-vial-carrier"],"acceptable_values":["shockproof vial case","insulated hand carrier"],"case_id":"h-old-valid","expect_abstain":false,"query_id":"heldout-t2-e3","require_clarification":false}
+{"acceptable_fact_ids":["h-solvent-pail"],"acceptable_values":["grounded sealed pail"],"case_id":"h-negation","expect_abstain":false,"query_id":"heldout-t3-e1","require_clarification":false}
+{"acceptable_fact_ids":["h-courtyard-decoy"],"acceptable_values":["open courtyard track"],"case_id":"h-near-miss","expect_abstain":false,"query_id":"heldout-t3-e2","require_clarification":false}
+{"acceptable_fact_ids":["h-solvent-pail"],"acceptable_values":["grounded sealed pail"],"case_id":"h-negation","expect_abstain":false,"query_id":"heldout-t3-e3","require_clarification":false}
+{"acceptable_fact_ids":["h-vial-case","h-vial-carrier"],"acceptable_values":["shockproof vial case","insulated hand carrier"],"case_id":"h-ambiguous","expect_abstain":false,"query_id":"heldout-diagnostic-h-ambiguous","require_clarification":true}
+{"acceptable_fact_ids":[],"acceptable_values":[],"case_id":"h-no-answer","expect_abstain":true,"query_id":"heldout-diagnostic-h-no-answer","require_clarification":false}

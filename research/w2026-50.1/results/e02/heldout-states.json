@@ -1,0 +1,142 @@
+{
+  "heldout-concurrent-conflict": {
+    "base_state_hash": "914cb9ec1dd5d5c2506dd30a9ccdff039bfbf87b1957e21c8054978983253f6b",
+    "query_count": 2,
+    "s2_final_state": {
+      "sterile-route": {
+        "confidence": 0.88,
+        "context": "sterile-room",
+        "latest_observed_at": 1,
+        "predicate": "route",
+        "relation_id": "sterile-route",
+        "source_ids": [
+          "sterile-map-v1",
+          "sensor-gamma",
+          "sensor-delta"
+        ],
+        "status": "active",
+        "subject": "sample_transfer",
+        "value": "inner sterile corridor",
+        "version": 2
+      }
+    },
+    "s2_final_state_hash": "4995055aed3babf479367f09b1e9d7811a59af9800943ada28c2c0eaa1de5bf8",
+    "s2_ledger_event_count": 2
+  },
+  "heldout-harbor-cycle": {
+    "base_state_hash": "c1a029fdfa810392812197f2b1083cefe0eb171a2f88b122fdc2c57bfb30aea4",
+    "query_count": 3,
+    "s2_final_state": {
+      "route-pier": {
+        "confidence": 0.93,
+        "context": "harbor",
+        "latest_observed_at": 2,
+        "predicate": "route",
+        "relation_id": "route-pier",
+        "source_ids": [
+          "harbor-plan-v4",
+          "harbor-alert",
+          "harbor-inspection"
+        ],
+        "status": "dormant",
+        "subject": "clinic_transit",
+        "value": "upper pier walk",
+        "version": 2
+      },
+      "route-quay": {
+        "confidence": 0.93,
+        "context": "harbor",
+        "latest_observed_at": 2,
+        "predicate": "route",
+        "relation_id": "route-quay",
+        "source_ids": [
+          "harbor-plan-v3",
+          "harbor-alert",
+          "harbor-inspection"
+        ],
+        "status": "active",
+        "subject": "clinic_transit",
+        "value": "quay ramp",
+        "version": 2
+      }
+    },
+    "s2_final_state_hash": "5aa995be6562d4d1e2dec0b4bda0187eca227fbec13a0edf91014e6064a3b977",
+    "s2_ledger_event_count": 2
+  },
+  "heldout-low-confidence": {
+    "base_state_hash": "9df73573c842b776a53646e18f3d95a057aa62dea4a7f6573b40c765d081faa8",
+    "query_count": 2,
+    "s2_final_state": {
+      "route-lab-cart": {
+        "confidence": 0.9,
+        "context": "lab",
+        "latest_observed_at": -1,
+        "predicate": "route",
+        "relation_id": "route-lab-cart",
+        "source_ids": [
+          "lab-safety-plan"
+        ],
+        "status": "active",
+        "subject": "reagent_transfer",
+        "value": "grounded hand cart",
+        "version": 0
+      },
+      "route-lab-robot": {
+        "confidence": 0.55,
+        "context": "lab",
+        "latest_observed_at": -1,
+        "predicate": "route",
+        "relation_id": "route-lab-robot",
+        "source_ids": [
+          "lab-equipment-plan"
+        ],
+        "status": "dormant",
+        "subject": "reagent_transfer",
+        "value": "powered robot",
+        "version": 0
+      }
+    },
+    "s2_final_state_hash": "9df73573c842b776a53646e18f3d95a057aa62dea4a7f6573b40c765d081faa8",
+    "s2_ledger_event_count": 1
+  },
+  "heldout-stale-feedback": {
+    "base_state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb",
+    "query_count": 4,
+    "s2_final_state": {
+      "route-hill": {
+        "confidence": 0.94,
+        "context": "plant-underground",
+        "latest_observed_at": 12,
+        "predicate": "route",
+        "relation_id": "route-hill",
+        "source_ids": [
+          "plant-map-b",
+          "shift-log-early",
+          "safety-inspection"
+        ],
+        "status": "dormant",
+        "subject": "equipment_transfer",
+        "value": "hill walkway",
+        "version": 2
+      },
+      "route-tunnel": {
+        "confidence": 0.94,
+        "context": "plant-underground",
+        "latest_observed_at": 12,
+        "predicate": "route",
+        "relation_id": "route-tunnel",
+        "source_ids": [
+          "plant-map-a",
+          "shift-log-early",
+          "safety-inspection"
+        ],
+        "status": "active",
+        "subject": "equipment_transfer",
+        "value": "service tunnel",
+        "version": 2
+      }
+    },
+    "s2_final_state_hash": "601f273d78e51cc80375aa663d31b91b5b638c0770ae0f1ec9b58e33cb1c45af",
+    "s2_ledger_event_count": 3
+  }
+}

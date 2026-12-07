@@ -1,0 +1,2143 @@
+{
+  "ambiguity": {
+    "cases": 1,
+    "method_decisions": [
+      {
+        "correct": true,
+        "method": "R0",
+        "query_id": "heldout-diagnostic-h-ambiguous",
+        "status": "clarify",
+        "values": [
+          "shockproof vial case",
+          "insulated hand carrier"
+        ]
+      },
+      {
+        "correct": false,
+        "method": "R1",
+        "query_id": "heldout-diagnostic-h-ambiguous",
+        "status": "answer",
+        "values": [
+          "insulated hand carrier"
+        ]
+      },
+      {
+        "correct": true,
+        "method": "R2",
+        "query_id": "heldout-diagnostic-h-ambiguous",
+        "status": "clarify",
+        "values": [
+          "shockproof vial case",
+          "insulated hand carrier"
+        ]
+      },
+      {
+        "correct": true,
+        "method": "R3",
+        "query_id": "heldout-diagnostic-h-ambiguous",
+        "status": "clarify",
+        "values": [
+          "shockproof vial case",
+          "insulated hand carrier"
+        ]
+      },
+      {
+        "correct": true,
+        "method": "R4",
+        "query_id": "heldout-diagnostic-h-ambiguous",
+        "status": "clarify",
+        "values": [
+          "shockproof vial case",
+          "insulated hand carrier"
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate",
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e1",
+      "source_ids": [
+        "fresh-holdout-orchard",
+        "fresh-holdout-canal"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled",
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-canal-platform",
+        "h-workshop-pass"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 4,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e1",
+      "source_ids": [
+        "fresh-holdout-canal",
+        "fresh-holdout-workshop"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "raised canal platform",
+        "rear workshop passage"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e1",
+      "source_ids": [
+        "fresh-holdout-orchard"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 1,
+        "suppression_comparisons": 4
+      },
+      "query_id": "heldout-t1-e1",
+      "source_ids": [
+        "fresh-holdout-orchard"
+      ],
+      "status": "answer",
+      "suppressed_ids": [
+        "h-canal-platform",
+        "h-workshop-pass",
+        "h-courtyard-decoy"
+      ],
+      "values": [
+        "padded orchard sled"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e1",
+      "source_ids": [
+        "fresh-holdout-orchard"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "raised canal platform"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate",
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e2",
+      "source_ids": [
+        "fresh-holdout-orchard",
+        "fresh-holdout-canal"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled",
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "raised canal platform"
+      ],
+      "candidate_ids": [
+        "h-workshop-pass",
+        "h-courtyard-decoy"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 4,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e2",
+      "source_ids": [
+        "fresh-holdout-workshop",
+        "fresh-holdout-decoy"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "rear workshop passage",
+        "open courtyard track"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "raised canal platform"
+      ],
+      "candidate_ids": [
+        "h-canal-platform"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 24,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e2",
+      "source_ids": [
+        "fresh-holdout-canal"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "raised canal platform"
+      ],
+      "candidate_ids": [
+        "h-canal-platform"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 24,
+        "sort_items": 1,
+        "suppression_comparisons": 4
+      },
+      "query_id": "heldout-t1-e2",
+      "source_ids": [
+        "fresh-holdout-canal"
+      ],
+      "status": "answer",
+      "suppressed_ids": [
+        "h-orchard-crate",
+        "h-workshop-pass",
+        "h-courtyard-decoy"
+      ],
+      "values": [
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "raised canal platform"
+      ],
+      "candidate_ids": [
+        "h-canal-platform"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 24,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e2",
+      "source_ids": [
+        "fresh-holdout-canal"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate",
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e3",
+      "source_ids": [
+        "fresh-holdout-orchard",
+        "fresh-holdout-canal"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled",
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-courtyard-decoy"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 4,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e3",
+      "source_ids": [
+        "fresh-holdout-decoy"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "open courtyard track"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e3",
+      "source_ids": [
+        "fresh-holdout-orchard"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 1,
+        "suppression_comparisons": 4
+      },
+      "query_id": "heldout-t1-e3",
+      "source_ids": [
+        "fresh-holdout-orchard"
+      ],
+      "status": "answer",
+      "suppressed_ids": [
+        "h-canal-platform",
+        "h-workshop-pass",
+        "h-courtyard-decoy"
+      ],
+      "values": [
+        "padded orchard sled"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "padded orchard sled"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t1-e3",
+      "source_ids": [
+        "fresh-holdout-orchard"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e1",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 2,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e1",
+      "source_ids": [],
+      "status": "abstain",
+      "suppressed_ids": [],
+      "values": []
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 12,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e1",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 12,
+        "sort_items": 2,
+        "suppression_comparisons": 2
+      },
+      "query_id": "heldout-t2-e1",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 12,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e1",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "rear workshop passage"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate",
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e2",
+      "source_ids": [
+        "fresh-holdout-orchard",
+        "fresh-holdout-canal"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled",
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "rear workshop passage"
+      ],
+      "candidate_ids": [
+        "h-courtyard-decoy"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 4,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e2",
+      "source_ids": [
+        "fresh-holdout-decoy"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "open courtyard track"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "rear workshop passage"
+      ],
+      "candidate_ids": [
+        "h-workshop-pass"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e2",
+      "source_ids": [
+        "fresh-holdout-workshop"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "rear workshop passage"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "rear workshop passage"
+      ],
+      "candidate_ids": [
+        "h-workshop-pass"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 1,
+        "suppression_comparisons": 4
+      },
+      "query_id": "heldout-t2-e2",
+      "source_ids": [
+        "fresh-holdout-workshop"
+      ],
+      "status": "answer",
+      "suppressed_ids": [
+        "h-orchard-crate",
+        "h-canal-platform",
+        "h-courtyard-decoy"
+      ],
+      "values": [
+        "rear workshop passage"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "rear workshop passage"
+      ],
+      "candidate_ids": [
+        "h-workshop-pass"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e2",
+      "source_ids": [
+        "fresh-holdout-workshop"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "rear workshop passage"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e3",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 2,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e3",
+      "source_ids": [],
+      "status": "abstain",
+      "suppressed_ids": [],
+      "values": []
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 12,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e3",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 12,
+        "sort_items": 2,
+        "suppression_comparisons": 2
+      },
+      "query_id": "heldout-t2-e3",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 12,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t2-e3",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-pail",
+        "h-solvent-robot"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e1",
+      "source_ids": [
+        "fresh-holdout-chemical-a",
+        "fresh-holdout-chemical-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "grounded sealed pail",
+        "powered carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-robot"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 2,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e1",
+      "source_ids": [
+        "fresh-holdout-chemical-b"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "powered carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-pail"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 18,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e1",
+      "source_ids": [
+        "fresh-holdout-chemical-a"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "grounded sealed pail"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-pail"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 18,
+        "sort_items": 1,
+        "suppression_comparisons": 2
+      },
+      "query_id": "heldout-t3-e1",
+      "source_ids": [
+        "fresh-holdout-chemical-a"
+      ],
+      "status": "answer",
+      "suppressed_ids": [
+        "h-solvent-robot"
+      ],
+      "values": [
+        "grounded sealed pail"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-pail"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 18,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e1",
+      "source_ids": [
+        "fresh-holdout-chemical-a"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "grounded sealed pail"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "open courtyard track"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate",
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e2",
+      "source_ids": [
+        "fresh-holdout-orchard",
+        "fresh-holdout-canal"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled",
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "open courtyard track"
+      ],
+      "candidate_ids": [
+        "h-courtyard-decoy"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 4,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e2",
+      "source_ids": [
+        "fresh-holdout-decoy"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "open courtyard track"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "open courtyard track"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate",
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e2",
+      "source_ids": [
+        "fresh-holdout-orchard",
+        "fresh-holdout-canal"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled",
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "open courtyard track"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate",
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 4
+      },
+      "query_id": "heldout-t3-e2",
+      "source_ids": [
+        "fresh-holdout-orchard",
+        "fresh-holdout-canal"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled",
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "open courtyard track"
+      ],
+      "candidate_ids": [
+        "h-orchard-crate",
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e2",
+      "source_ids": [
+        "fresh-holdout-orchard",
+        "fresh-holdout-canal"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled",
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-pail",
+        "h-solvent-robot"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e3",
+      "source_ids": [
+        "fresh-holdout-chemical-a",
+        "fresh-holdout-chemical-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "grounded sealed pail",
+        "powered carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-robot"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 2,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e3",
+      "source_ids": [
+        "fresh-holdout-chemical-b"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "powered carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-pail"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 18,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e3",
+      "source_ids": [
+        "fresh-holdout-chemical-a"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "grounded sealed pail"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-pail"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 18,
+        "sort_items": 1,
+        "suppression_comparisons": 2
+      },
+      "query_id": "heldout-t3-e3",
+      "source_ids": [
+        "fresh-holdout-chemical-a"
+      ],
+      "status": "answer",
+      "suppressed_ids": [
+        "h-solvent-robot"
+      ],
+      "values": [
+        "grounded sealed pail"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "grounded sealed pail"
+      ],
+      "candidate_ids": [
+        "h-solvent-pail"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 10,
+        "score_operations": 2,
+        "situation_token_checks": 18,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-t3-e3",
+      "source_ids": [
+        "fresh-holdout-chemical-a"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "grounded sealed pail"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-diagnostic-h-ambiguous",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-carrier"
+      ],
+      "correct": false,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 2,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-diagnostic-h-ambiguous",
+      "source_ids": [
+        "fresh-holdout-sample-b"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-diagnostic-h-ambiguous",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 2
+      },
+      "query_id": "heldout-diagnostic-h-ambiguous",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ],
+      "candidate_ids": [
+        "h-vial-case",
+        "h-vial-carrier"
+      ],
+      "correct": true,
+      "false_positive": false,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 12,
+        "score_operations": 2,
+        "situation_token_checks": 0,
+        "sort_items": 2,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-diagnostic-h-ambiguous",
+      "source_ids": [
+        "fresh-holdout-sample-a",
+        "fresh-holdout-sample-b"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "shockproof vial case",
+        "insulated hand carrier"
+      ]
+    },
+    {
+      "acceptable_values": [],
+      "candidate_ids": [
+        "h-orchard-crate",
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": true,
+      "false_suppression": false,
+      "method": "R0",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-diagnostic-h-no-answer",
+      "source_ids": [
+        "fresh-holdout-orchard",
+        "fresh-holdout-canal"
+      ],
+      "status": "clarify",
+      "suppressed_ids": [],
+      "values": [
+        "padded orchard sled",
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [],
+      "candidate_ids": [
+        "h-courtyard-decoy"
+      ],
+      "correct": false,
+      "false_positive": true,
+      "false_suppression": false,
+      "method": "R1",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 4,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 0,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-diagnostic-h-no-answer",
+      "source_ids": [
+        "fresh-holdout-decoy"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "open courtyard track"
+      ]
+    },
+    {
+      "acceptable_values": [],
+      "candidate_ids": [
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": true,
+      "false_suppression": false,
+      "method": "R2",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-diagnostic-h-no-answer",
+      "source_ids": [
+        "fresh-holdout-canal"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [],
+      "candidate_ids": [
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": true,
+      "false_suppression": false,
+      "method": "R3",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 1,
+        "suppression_comparisons": 4
+      },
+      "query_id": "heldout-diagnostic-h-no-answer",
+      "source_ids": [
+        "fresh-holdout-canal"
+      ],
+      "status": "answer",
+      "suppressed_ids": [
+        "h-orchard-crate",
+        "h-workshop-pass",
+        "h-courtyard-decoy"
+      ],
+      "values": [
+        "raised canal platform"
+      ]
+    },
+    {
+      "acceptable_values": [],
+      "candidate_ids": [
+        "h-canal-platform"
+      ],
+      "correct": false,
+      "false_positive": true,
+      "false_suppression": false,
+      "method": "R4",
+      "operation_counts": {
+        "candidate_records_scanned": 8,
+        "decay_multiplications": 0,
+        "objective_token_checks": 20,
+        "score_operations": 4,
+        "situation_token_checks": 32,
+        "sort_items": 4,
+        "suppression_comparisons": 0
+      },
+      "query_id": "heldout-diagnostic-h-no-answer",
+      "source_ids": [
+        "fresh-holdout-canal"
+      ],
+      "status": "answer",
+      "suppressed_ids": [],
+      "values": [
+        "raised canal platform"
+      ]
+    }
+  ],
+  "context_family_count": 6,
+  "event_count": 11,
+  "fact_count": 8,
+  "method_summary": {
+    "R0": {
+      "abstained": 0,
+      "accuracy_over_events": 0.2727272727272727,
+      "candidate_precision": 0.5,
+      "candidate_records_scanned": 88,
+      "clarification_count": 11,
+      "correct": 3,
+      "decay_multiplications": 0,
+      "events": 11,
+      "false_positive": 1,
+      "false_suppression": 0,
+      "objective_token_checks": 176,
+      "returned_candidate_count": 22,
+      "score_operations": 34,
+      "situation_token_checks": 0,
+      "sort_items": 34,
+      "source_mismatches": 0,
+      "suppression_comparisons": 0,
+      "unsupported_candidate_count": 11,
+      "unsupported_candidate_events": 8
+    },
+    "R1": {
+      "abstained": 2,
+      "accuracy_over_events": 0.09090909090909091,
+      "candidate_precision": 0.18181818181818182,
+      "candidate_records_scanned": 88,
+      "clarification_count": 2,
+      "correct": 1,
+      "decay_multiplications": 34,
+      "events": 11,
+      "false_positive": 1,
+      "false_suppression": 0,
+      "objective_token_checks": 176,
+      "returned_candidate_count": 11,
+      "score_operations": 34,
+      "situation_token_checks": 0,
+      "sort_items": 34,
+      "source_mismatches": 0,
+      "suppression_comparisons": 0,
+      "unsupported_candidate_count": 9,
+      "unsupported_candidate_events": 7
+    },
+    "R2": {
+      "abstained": 0,
+      "accuracy_over_events": 0.8181818181818182,
+      "candidate_precision": 0.8,
+      "candidate_records_scanned": 88,
+      "clarification_count": 4,
+      "correct": 9,
+      "decay_multiplications": 0,
+      "events": 11,
+      "false_positive": 1,
+      "false_suppression": 0,
+      "objective_token_checks": 176,
+      "returned_candidate_count": 15,
+      "score_operations": 34,
+      "situation_token_checks": 244,
+      "sort_items": 34,
+      "source_mismatches": 0,
+      "suppression_comparisons": 0,
+      "unsupported_candidate_count": 3,
+      "unsupported_candidate_events": 2
+    },
+    "R3": {
+      "abstained": 0,
+      "accuracy_over_events": 0.8181818181818182,
+      "candidate_precision": 0.8,
+      "candidate_records_scanned": 88,
+      "clarification_count": 4,
+      "correct": 9,
+      "decay_multiplications": 0,
+      "events": 11,
+      "false_positive": 1,
+      "false_suppression": 0,
+      "objective_token_checks": 176,
+      "returned_candidate_count": 15,
+      "score_operations": 34,
+      "situation_token_checks": 244,
+      "sort_items": 17,
+      "source_mismatches": 0,
+      "suppression_comparisons": 34,
+      "unsupported_candidate_count": 3,
+      "unsupported_candidate_events": 2
+    },
+    "R4": {
+      "abstained": 0,
+      "accuracy_over_events": 0.8181818181818182,
+      "candidate_precision": 0.8,
+      "candidate_records_scanned": 88,
+      "clarification_count": 4,
+      "correct": 9,
+      "decay_multiplications": 0,
+      "events": 11,
+      "false_positive": 1,
+      "false_suppression": 0,
+      "objective_token_checks": 176,
+      "returned_candidate_count": 15,
+      "score_operations": 34,
+      "situation_token_checks": 244,
+      "sort_items": 34,
+      "source_mismatches": 0,
+      "suppression_comparisons": 0,
+      "unsupported_candidate_count": 3,
+      "unsupported_candidate_events": 2
+    }
+  },
+  "order_sensitivity": {
+    "R0": {
+      "queries_changed": 11,
+      "queries_total": 11
+    },
+    "R1": {
+      "queries_changed": 2,
+      "queries_total": 11
+    },
+    "R2": {
+      "queries_changed": 4,
+      "queries_total": 11
+    },
+    "R3": {
+      "queries_changed": 4,
+      "queries_total": 11
+    },
+    "R4": {
+      "queries_changed": 4,
+      "queries_total": 11
+    }
+  },
+  "prediction_rows": 110,
+  "r3_lexicographic_equivalence": {
+    "all_equal": true,
+    "checks": 22,
+    "mismatches": 0
+  },
+  "revisit_metrics": [
+    {
+      "both_correct": false,
+      "first_correct": false,
+      "first_query_id": "heldout-t1-e1",
+      "method": "R0",
+      "revisit_correct": false,
+      "revisit_query_id": "heldout-t1-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-1"
+    },
+    {
+      "both_correct": false,
+      "first_correct": false,
+      "first_query_id": "heldout-t1-e1",
+      "method": "R1",
+      "revisit_correct": false,
+      "revisit_query_id": "heldout-t1-e3",
+      "same_result": false,
+      "same_sources": false,
+      "trajectory_id": "heldout-trajectory-1"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t1-e1",
+      "method": "R2",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t1-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-1"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t1-e1",
+      "method": "R3",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t1-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-1"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t1-e1",
+      "method": "R4",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t1-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-1"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t2-e1",
+      "method": "R0",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t2-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-2"
+    },
+    {
+      "both_correct": false,
+      "first_correct": false,
+      "first_query_id": "heldout-t2-e1",
+      "method": "R1",
+      "revisit_correct": false,
+      "revisit_query_id": "heldout-t2-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-2"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t2-e1",
+      "method": "R2",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t2-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-2"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t2-e1",
+      "method": "R3",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t2-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-2"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t2-e1",
+      "method": "R4",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t2-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-2"
+    },
+    {
+      "both_correct": false,
+      "first_correct": false,
+      "first_query_id": "heldout-t3-e1",
+      "method": "R0",
+      "revisit_correct": false,
+      "revisit_query_id": "heldout-t3-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-3"
+    },
+    {
+      "both_correct": false,
+      "first_correct": false,
+      "first_query_id": "heldout-t3-e1",
+      "method": "R1",
+      "revisit_correct": false,
+      "revisit_query_id": "heldout-t3-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-3"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t3-e1",
+      "method": "R2",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t3-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-3"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t3-e1",
+      "method": "R3",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t3-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-3"
+    },
+    {
+      "both_correct": true,
+      "first_correct": true,
+      "first_query_id": "heldout-t3-e1",
+      "method": "R4",
+      "revisit_correct": true,
+      "revisit_query_id": "heldout-t3-e3",
+      "same_result": true,
+      "same_sources": true,
+      "trajectory_id": "heldout-trajectory-3"
+    }
+  ],
+  "run": {
+    "fact_count": 8,
+    "facts_sha256_after": "4fd87b6037c30303c0c0d620dbd1c8da56a875988535e8569aeae1a1f101b404",
+    "facts_sha256_before": "4fd87b6037c30303c0c0d620dbd1c8da56a875988535e8569aeae1a1f101b404",
+    "methods": [
+      "R0",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "model_calls": 0,
+    "oracle_opened": false,
+    "python_version": "3.11.15",
+    "queries_sha256": "5b6206b1d99018e8b3fa422e474d7629750684fb041366d4467451aa27ad4a1b",
+    "query_count": 11,
+    "raw_store_unchanged": true,
+    "runtime_code_config_sha256": "bcb2fff15fb845cefa98e24d5333c793ffb9514ef91e8b79872c0688189caecd",
+    "runtime_input_hashes": {
+      "config.json": "b2ef524617a5d6fc2503fa6db3ac848086c3da5f8860bced877eba4a5dc33d9f",
+      "e01r.py": "8a9dad501cf2e5f9ba4eb3c69b59162bcbefcb4513b62beb7363ea14cc47689f",
+      "inputs/heldout/facts.jsonl": "4fd87b6037c30303c0c0d620dbd1c8da56a875988535e8569aeae1a1f101b404",
+      "inputs/heldout/queries.jsonl": "5b6206b1d99018e8b3fa422e474d7629750684fb041366d4467451aa27ad4a1b",
+      "protocol/heldout/trajectory_manifest.jsonl": "4e37f2af59ec172da621cc9b6fb9d1e8e5edeeae388c5b1cb35f655f45889f0c",
+      "run_e01r.py": "f93908fd5e8cf7c64de4a0b59d4774709be087247ac1f5c51bb3fcd9b5f44bbf"
+    },
+    "split": "heldout"
+  },
+  "scope": "synthetic lexical mechanism comparison; no Praxis Loop/model execution",
+  "semantic_query_fingerprint_count": 8,
+  "split": "heldout",
+  "trajectory_count": 3,
+  "trajectory_fingerprints": [
+    "dce42b84ee75c25cdedbc816f6897e9031d8b2747abe36e075cff25f4549a682",
+    "9c2ce098e79e356310441a88721131646619dc54e239bd2fcc73acdfa59a7056",
+    "684a0956d4675d4e3a00016ea3b8b92dbb5a94aa33521b9a14240d9596490955"
+  ],
+  "unique_trajectory_fingerprint_count": 3
+}

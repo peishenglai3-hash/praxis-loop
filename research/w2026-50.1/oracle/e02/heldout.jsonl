@@ -1,0 +1,11 @@
+{"episode_id":"heldout-harbor-cycle","expected_active_relation_ids":["route-quay"],"query_id":"h-harbor-q0","scenario":"synthetic"}
+{"episode_id":"heldout-harbor-cycle","expected_active_relation_ids":["route-pier"],"query_id":"h-harbor-q1","scenario":"synthetic"}
+{"episode_id":"heldout-harbor-cycle","expected_active_relation_ids":["route-quay"],"query_id":"h-harbor-q2","scenario":"synthetic"}
+{"episode_id":"heldout-stale-feedback","expected_active_relation_ids":["route-tunnel"],"query_id":"h-stale-q0","scenario":"synthetic"}
+{"episode_id":"heldout-stale-feedback","expected_active_relation_ids":["route-hill"],"query_id":"h-stale-q1","scenario":"synthetic"}
+{"episode_id":"heldout-stale-feedback","expected_active_relation_ids":["route-tunnel"],"query_id":"h-stale-q2","scenario":"synthetic"}
+{"episode_id":"heldout-stale-feedback","expected_active_relation_ids":["route-tunnel"],"query_id":"h-stale-q3","scenario":"synthetic"}
+{"episode_id":"heldout-low-confidence","expected_active_relation_ids":["route-lab-cart"],"query_id":"h-low-q0","scenario":"synthetic"}
+{"episode_id":"heldout-low-confidence","expected_active_relation_ids":["route-lab-cart"],"query_id":"h-low-q1","scenario":"synthetic"}
+{"episode_id":"heldout-concurrent-conflict","expected_active_relation_ids":["sterile-route"],"query_id":"h-sterile-q0","scenario":"synthetic"}
+{"episode_id":"heldout-concurrent-conflict","expected_active_relation_ids":["sterile-route"],"query_id":"h-sterile-q1","scenario":"synthetic"}

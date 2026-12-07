@@ -1,0 +1,37 @@
+{
+  "baseline_commit": "f6572740dcbfcd4c5838b62476005db3df986596",
+  "file_hashes": {
+    "build_data.py": "47e1259c2e855a1a057a64fd32db55edfbe50e45e84d13d531a4ecfba27eb7a2",
+    "config.json": "b2ef524617a5d6fc2503fa6db3ac848086c3da5f8860bced877eba4a5dc33d9f",
+    "e01r.py": "8a9dad501cf2e5f9ba4eb3c69b59162bcbefcb4513b62beb7363ea14cc47689f",
+    "evaluate_e01r.py": "094991d7207b7ae04b49fc528eeb7a4eec7bc5d35274f6540108feaf5d587237",
+    "freeze.py": "292554d67040adeae57df2597e1e694499b1126e1ed6ba7c7877490752a197e8",
+    "freeze_e01r.py": "e57ec2f0acabfaa3bf9860fc7c35566f4f0dae25c822fa573f64de2973e86cb3",
+    "inputs/dev/facts.jsonl": "80e4714e9e3146d3d62e74723e56aa9e44664712914fe5f871ead3271904be38",
+    "inputs/dev/queries.jsonl": "7ec7b997b74220f0ed7270ab0c148f239da78fab4607f0854c77fe37d2066da4",
+    "inputs/heldout/facts.jsonl": "4fd87b6037c30303c0c0d620dbd1c8da56a875988535e8569aeae1a1f101b404",
+    "inputs/heldout/queries.jsonl": "5b6206b1d99018e8b3fa422e474d7629750684fb041366d4467451aa27ad4a1b",
+    "oracle/dev.jsonl": "d752d3e5a1b6fe76640f497eb87c46c383c9833f720db40321135f56d9b2bb47",
+    "oracle/heldout.jsonl": "7c0cc932b3a1e7b7eeb02ca4e106a1d07c0e391750f22ea7d95ee816640d279d",
+    "protocol/dev/trajectory_manifest.jsonl": "8fdd54741a5592ddddc4b59a7dfa2d64939a0d00bcd017263b0b4afbace0c22b",
+    "protocol/heldout/trajectory_manifest.jsonl": "4e37f2af59ec172da621cc9b6fb9d1e8e5edeeae388c5b1cb35f655f45889f0c",
+    "results/e01r/dev-summary.json": "818f206fb9a9a865736a1a86427b5641a5ad4a96dc33a3dde23df99b5c442275",
+    "results/e01r/dev.jsonl": "89ef19900121e887717b2627de92474422f6efd7ecb58231bdffe6934abd923f",
+    "run_e01r.py": "f93908fd5e8cf7c64de4a0b59d4774709be087247ac1f5c51bb3fcd9b5f44bbf",
+    "test_e01r.py": "26aa406901aeb6bfb378a2680f28053c29673e8bc46a07648f361d818afb453e"
+  },
+  "holdout_seeds": [
+    101,
+    113,
+    127
+  ],
+  "holdout_status": "fresh replacement; prior exposed split invalidated after evaluator audit",
+  "model_calls": 0,
+  "oracle_access": "evaluator-only; predictor does not open oracle files",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python_version": "3.11.15",
+  "runtime_code_config_sha256": "bcb2fff15fb845cefa98e24d5333c793ffb9514ef91e8b79872c0688189caecd",
+  "schema": "PX-W50.1-E01R-FREEZE-v1",
+  "source_main_at_start": "8bc83272f2915034f71b62c863ffe4fdae3cd7b8",
+  "stage": "dev-evaluated-heldout-frozen"
+}

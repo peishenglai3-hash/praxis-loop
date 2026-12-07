@@ -1,0 +1,30 @@
+{
+  "abstain_threshold": 0.0,
+  "ambiguity_tolerance": 1e-09,
+  "context_weight": 0.55,
+  "decay_horizon_ticks": 48,
+  "methods": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "model_calls": 0,
+  "objective_weight": 0.45,
+  "output_cap": 2,
+  "seeds": {
+    "dev": [
+      11,
+      29,
+      47
+    ],
+    "heldout": [
+      101,
+      113,
+      127
+    ]
+  },
+  "soft_penalty": 0.25,
+  "tokenizer": "python-regex-ascii-v1"
+}

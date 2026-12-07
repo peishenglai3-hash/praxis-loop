@@ -1,0 +1,11 @@
+{"acceptable_fact_ids":["d-route-north"],"acceptable_values":["north shaded lane"],"case_id":"d-clean","expect_abstain":false,"query_id":"dev-t1-e1","require_clarification":false}
+{"acceptable_fact_ids":["d-route-east"],"acceptable_values":["east covered aisle"],"case_id":"d-dock","expect_abstain":false,"query_id":"dev-t1-e2","require_clarification":false}
+{"acceptable_fact_ids":["d-route-north"],"acceptable_values":["north shaded lane"],"case_id":"d-revisit","expect_abstain":false,"query_id":"dev-t1-e3","require_clarification":false}
+{"acceptable_fact_ids":["d-specimen-cart","d-specimen-box"],"acceptable_values":["insulated trolley","sealed chilled carrier"],"case_id":"d-old-valid","expect_abstain":false,"query_id":"dev-t2-e1","require_clarification":false}
+{"acceptable_fact_ids":["d-route-west"],"acceptable_values":["west service passage"],"case_id":"d-change","expect_abstain":false,"query_id":"dev-t2-e2","require_clarification":false}
+{"acceptable_fact_ids":["d-specimen-cart","d-specimen-box"],"acceptable_values":["insulated trolley","sealed chilled carrier"],"case_id":"d-old-valid","expect_abstain":false,"query_id":"dev-t2-e3","require_clarification":false}
+{"acceptable_fact_ids":["d-hazard-manual"],"acceptable_values":["sealed manual carrier"],"case_id":"d-negation","expect_abstain":false,"query_id":"dev-t3-e1","require_clarification":false}
+{"acceptable_fact_ids":["d-route-decoy"],"acceptable_values":["north loading lane"],"case_id":"d-near-miss","expect_abstain":false,"query_id":"dev-t3-e2","require_clarification":false}
+{"acceptable_fact_ids":["d-hazard-manual"],"acceptable_values":["sealed manual carrier"],"case_id":"d-negation","expect_abstain":false,"query_id":"dev-t3-e3","require_clarification":false}
+{"acceptable_fact_ids":["d-specimen-cart","d-specimen-box"],"acceptable_values":["insulated trolley","sealed chilled carrier"],"case_id":"d-ambiguous","expect_abstain":false,"query_id":"dev-diagnostic-d-ambiguous","require_clarification":true}
+{"acceptable_fact_ids":[],"acceptable_values":[],"case_id":"d-no-answer","expect_abstain":true,"query_id":"dev-diagnostic-d-no-answer","require_clarification":false}

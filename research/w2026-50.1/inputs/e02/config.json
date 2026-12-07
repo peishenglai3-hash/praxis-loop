@@ -1,0 +1,7 @@
+{
+  "confidence_threshold": 0.65,
+  "max_relations_per_update": 2,
+  "model_calls": 0,
+  "output_cap": 2,
+  "schema": "PX-W50.1-E02-CONFIG-v1"
+}

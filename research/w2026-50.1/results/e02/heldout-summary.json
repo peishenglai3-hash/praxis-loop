@@ -1,0 +1,821 @@
+{
+  "counterfactual_pairs": [
+    {
+      "arm": "S0",
+      "episode_id": "heldout-harbor-cycle",
+      "expected_distinct_outputs": 2,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": true,
+      "pair_id": "h-harbor-same-query",
+      "query_count": 3
+    },
+    {
+      "arm": "S1",
+      "episode_id": "heldout-harbor-cycle",
+      "expected_distinct_outputs": 2,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": true,
+      "pair_id": "h-harbor-same-query",
+      "query_count": 3
+    },
+    {
+      "arm": "S2",
+      "episode_id": "heldout-harbor-cycle",
+      "expected_distinct_outputs": 2,
+      "history_sensitive": true,
+      "observed_distinct_outputs": 2,
+      "oracle_history_changes": true,
+      "pair_id": "h-harbor-same-query",
+      "query_count": 3
+    },
+    {
+      "arm": "S0",
+      "episode_id": "heldout-stale-feedback",
+      "expected_distinct_outputs": 2,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": true,
+      "pair_id": "h-stale-same-query",
+      "query_count": 4
+    },
+    {
+      "arm": "S1",
+      "episode_id": "heldout-stale-feedback",
+      "expected_distinct_outputs": 2,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": true,
+      "pair_id": "h-stale-same-query",
+      "query_count": 4
+    },
+    {
+      "arm": "S2",
+      "episode_id": "heldout-stale-feedback",
+      "expected_distinct_outputs": 2,
+      "history_sensitive": true,
+      "observed_distinct_outputs": 2,
+      "oracle_history_changes": true,
+      "pair_id": "h-stale-same-query",
+      "query_count": 4
+    },
+    {
+      "arm": "S0",
+      "episode_id": "heldout-low-confidence",
+      "expected_distinct_outputs": 1,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": false,
+      "pair_id": "h-low-same-query",
+      "query_count": 2
+    },
+    {
+      "arm": "S1",
+      "episode_id": "heldout-low-confidence",
+      "expected_distinct_outputs": 1,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": false,
+      "pair_id": "h-low-same-query",
+      "query_count": 2
+    },
+    {
+      "arm": "S2",
+      "episode_id": "heldout-low-confidence",
+      "expected_distinct_outputs": 1,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": false,
+      "pair_id": "h-low-same-query",
+      "query_count": 2
+    },
+    {
+      "arm": "S0",
+      "episode_id": "heldout-concurrent-conflict",
+      "expected_distinct_outputs": 1,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": false,
+      "pair_id": "h-sterile-same-query",
+      "query_count": 2
+    },
+    {
+      "arm": "S1",
+      "episode_id": "heldout-concurrent-conflict",
+      "expected_distinct_outputs": 1,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": false,
+      "pair_id": "h-sterile-same-query",
+      "query_count": 2
+    },
+    {
+      "arm": "S2",
+      "episode_id": "heldout-concurrent-conflict",
+      "expected_distinct_outputs": 1,
+      "history_sensitive": false,
+      "observed_distinct_outputs": 1,
+      "oracle_history_changes": false,
+      "pair_id": "h-sterile-same-query",
+      "query_count": 2
+    }
+  ],
+  "details": [
+    {
+      "access_and_work": {
+        "compute_ops": 4,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-quay"
+      ],
+      "arm": "S0",
+      "correct": true,
+      "episode_id": "heldout-harbor-cycle",
+      "expected": [
+        "route-quay"
+      ],
+      "query_id": "h-harbor-q0",
+      "state_hash": "c1a029fdfa810392812197f2b1083cefe0eb171a2f88b122fdc2c57bfb30aea4"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-quay"
+      ],
+      "arm": "S1",
+      "correct": true,
+      "episode_id": "heldout-harbor-cycle",
+      "expected": [
+        "route-quay"
+      ],
+      "query_id": "h-harbor-q0",
+      "state_hash": "c1a029fdfa810392812197f2b1083cefe0eb171a2f88b122fdc2c57bfb30aea4"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-quay"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-harbor-cycle",
+      "expected": [
+        "route-quay"
+      ],
+      "query_id": "h-harbor-q0",
+      "state_hash": "c1a029fdfa810392812197f2b1083cefe0eb171a2f88b122fdc2c57bfb30aea4"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 6,
+        "feedback_records_visible": 1,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-quay"
+      ],
+      "arm": "S0",
+      "correct": false,
+      "episode_id": "heldout-harbor-cycle",
+      "expected": [
+        "route-pier"
+      ],
+      "query_id": "h-harbor-q1",
+      "state_hash": "c1a029fdfa810392812197f2b1083cefe0eb171a2f88b122fdc2c57bfb30aea4"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 1,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-quay"
+      ],
+      "arm": "S1",
+      "correct": false,
+      "episode_id": "heldout-harbor-cycle",
+      "expected": [
+        "route-pier"
+      ],
+      "query_id": "h-harbor-q1",
+      "state_hash": "c1a029fdfa810392812197f2b1083cefe0eb171a2f88b122fdc2c57bfb30aea4"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 9,
+        "feedback_records_visible": 1,
+        "feedback_transactions_applied": 1
+      },
+      "actual": [
+        "route-pier"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-harbor-cycle",
+      "expected": [
+        "route-pier"
+      ],
+      "query_id": "h-harbor-q1",
+      "state_hash": "040e7b0192c30b1de6cef108d49cdbb29f71e798be7bb575632469c7277d8f3f"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 8,
+        "feedback_records_visible": 2,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-quay"
+      ],
+      "arm": "S0",
+      "correct": true,
+      "episode_id": "heldout-harbor-cycle",
+      "expected": [
+        "route-quay"
+      ],
+      "query_id": "h-harbor-q2",
+      "state_hash": "1aea3f7b003d639ecb3112eb3b3952f8d7b8315f69f7373ef5839db53de991ee"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 2,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-quay"
+      ],
+      "arm": "S1",
+      "correct": true,
+      "episode_id": "heldout-harbor-cycle",
+      "expected": [
+        "route-quay"
+      ],
+      "query_id": "h-harbor-q2",
+      "state_hash": "c1a029fdfa810392812197f2b1083cefe0eb171a2f88b122fdc2c57bfb30aea4"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 9,
+        "feedback_records_visible": 2,
+        "feedback_transactions_applied": 2
+      },
+      "actual": [
+        "route-quay"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-harbor-cycle",
+      "expected": [
+        "route-quay"
+      ],
+      "query_id": "h-harbor-q2",
+      "state_hash": "5aa995be6562d4d1e2dec0b4bda0187eca227fbec13a0edf91014e6064a3b977"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 4,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S0",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-tunnel"
+      ],
+      "query_id": "h-stale-q0",
+      "state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S1",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-tunnel"
+      ],
+      "query_id": "h-stale-q0",
+      "state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-tunnel"
+      ],
+      "query_id": "h-stale-q0",
+      "state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 6,
+        "feedback_records_visible": 1,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S0",
+      "correct": false,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-hill"
+      ],
+      "query_id": "h-stale-q1",
+      "state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 1,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S1",
+      "correct": false,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-hill"
+      ],
+      "query_id": "h-stale-q1",
+      "state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 9,
+        "feedback_records_visible": 1,
+        "feedback_transactions_applied": 1
+      },
+      "actual": [
+        "route-hill"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-hill"
+      ],
+      "query_id": "h-stale-q1",
+      "state_hash": "1acce0f3593f1d4a5b1ba5391ba7814cb5d7abd47e555cbaecf60311da7732fc"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 8,
+        "feedback_records_visible": 2,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S0",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-tunnel"
+      ],
+      "query_id": "h-stale-q2",
+      "state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 2,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S1",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-tunnel"
+      ],
+      "query_id": "h-stale-q2",
+      "state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 9,
+        "feedback_records_visible": 2,
+        "feedback_transactions_applied": 2
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-tunnel"
+      ],
+      "query_id": "h-stale-q2",
+      "state_hash": "601f273d78e51cc80375aa663d31b91b5b638c0770ae0f1ec9b58e33cb1c45af"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 10,
+        "feedback_records_visible": 3,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S0",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-tunnel"
+      ],
+      "query_id": "h-stale-q3",
+      "state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 3,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S1",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-tunnel"
+      ],
+      "query_id": "h-stale-q3",
+      "state_hash": "ceef58fe560b53c5087067013b3ca345fc0e33c0133789ba99b25fb6b81d46fb"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 9,
+        "feedback_records_visible": 3,
+        "feedback_transactions_applied": 3
+      },
+      "actual": [
+        "route-tunnel"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-stale-feedback",
+      "expected": [
+        "route-tunnel"
+      ],
+      "query_id": "h-stale-q3",
+      "state_hash": "601f273d78e51cc80375aa663d31b91b5b638c0770ae0f1ec9b58e33cb1c45af"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 4,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-lab-cart"
+      ],
+      "arm": "S0",
+      "correct": true,
+      "episode_id": "heldout-low-confidence",
+      "expected": [
+        "route-lab-cart"
+      ],
+      "query_id": "h-low-q0",
+      "state_hash": "9df73573c842b776a53646e18f3d95a057aa62dea4a7f6573b40c765d081faa8"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-lab-cart"
+      ],
+      "arm": "S1",
+      "correct": true,
+      "episode_id": "heldout-low-confidence",
+      "expected": [
+        "route-lab-cart"
+      ],
+      "query_id": "h-low-q0",
+      "state_hash": "9df73573c842b776a53646e18f3d95a057aa62dea4a7f6573b40c765d081faa8"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-lab-cart"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-low-confidence",
+      "expected": [
+        "route-lab-cart"
+      ],
+      "query_id": "h-low-q0",
+      "state_hash": "9df73573c842b776a53646e18f3d95a057aa62dea4a7f6573b40c765d081faa8"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 6,
+        "feedback_records_visible": 1,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-lab-cart"
+      ],
+      "arm": "S0",
+      "correct": true,
+      "episode_id": "heldout-low-confidence",
+      "expected": [
+        "route-lab-cart"
+      ],
+      "query_id": "h-low-q1",
+      "state_hash": "9df73573c842b776a53646e18f3d95a057aa62dea4a7f6573b40c765d081faa8"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 1,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "route-lab-cart"
+      ],
+      "arm": "S1",
+      "correct": true,
+      "episode_id": "heldout-low-confidence",
+      "expected": [
+        "route-lab-cart"
+      ],
+      "query_id": "h-low-q1",
+      "state_hash": "9df73573c842b776a53646e18f3d95a057aa62dea4a7f6573b40c765d081faa8"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 9,
+        "feedback_records_visible": 1,
+        "feedback_transactions_applied": 1
+      },
+      "actual": [
+        "route-lab-cart"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-low-confidence",
+      "expected": [
+        "route-lab-cart"
+      ],
+      "query_id": "h-low-q1",
+      "state_hash": "9df73573c842b776a53646e18f3d95a057aa62dea4a7f6573b40c765d081faa8"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 2,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "sterile-route"
+      ],
+      "arm": "S0",
+      "correct": true,
+      "episode_id": "heldout-concurrent-conflict",
+      "expected": [
+        "sterile-route"
+      ],
+      "query_id": "h-sterile-q0",
+      "state_hash": "914cb9ec1dd5d5c2506dd30a9ccdff039bfbf87b1957e21c8054978983253f6b"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 1,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "sterile-route"
+      ],
+      "arm": "S1",
+      "correct": true,
+      "episode_id": "heldout-concurrent-conflict",
+      "expected": [
+        "sterile-route"
+      ],
+      "query_id": "h-sterile-q0",
+      "state_hash": "914cb9ec1dd5d5c2506dd30a9ccdff039bfbf87b1957e21c8054978983253f6b"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 1,
+        "feedback_records_visible": 0,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "sterile-route"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-concurrent-conflict",
+      "expected": [
+        "sterile-route"
+      ],
+      "query_id": "h-sterile-q0",
+      "state_hash": "914cb9ec1dd5d5c2506dd30a9ccdff039bfbf87b1957e21c8054978983253f6b"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 4,
+        "feedback_records_visible": 2,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "sterile-route"
+      ],
+      "arm": "S0",
+      "correct": true,
+      "episode_id": "heldout-concurrent-conflict",
+      "expected": [
+        "sterile-route"
+      ],
+      "query_id": "h-sterile-q1",
+      "state_hash": "914cb9ec1dd5d5c2506dd30a9ccdff039bfbf87b1957e21c8054978983253f6b"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 1,
+        "feedback_records_visible": 2,
+        "feedback_transactions_applied": 0
+      },
+      "actual": [
+        "sterile-route"
+      ],
+      "arm": "S1",
+      "correct": true,
+      "episode_id": "heldout-concurrent-conflict",
+      "expected": [
+        "sterile-route"
+      ],
+      "query_id": "h-sterile-q1",
+      "state_hash": "914cb9ec1dd5d5c2506dd30a9ccdff039bfbf87b1957e21c8054978983253f6b"
+    },
+    {
+      "access_and_work": {
+        "compute_ops": 9,
+        "feedback_records_visible": 2,
+        "feedback_transactions_applied": 2
+      },
+      "actual": [
+        "sterile-route"
+      ],
+      "arm": "S2",
+      "correct": true,
+      "episode_id": "heldout-concurrent-conflict",
+      "expected": [
+        "sterile-route"
+      ],
+      "query_id": "h-sterile-q1",
+      "state_hash": "4995055aed3babf479367f09b1e9d7811a59af9800943ada28c2c0eaa1de5bf8"
+    }
+  ],
+  "episode_count": 4,
+  "ledger": {
+    "accepted": 6,
+    "changed_relation_records": 10,
+    "cost_ops": 50,
+    "entries": 8,
+    "reasons": {
+      "accepted": 6,
+      "below_confidence_threshold": 1,
+      "stale_observation": 1
+    },
+    "rejected": 2
+  },
+  "method_summary": {
+    "S0": {
+      "abstentions": 0,
+      "accuracy_over_queries": 0.8181818181818182,
+      "compute_ops": 62,
+      "correct": 9,
+      "mismatches": [
+        {
+          "actual": [
+            "route-quay"
+          ],
+          "expected": [
+            "route-pier"
+          ],
+          "query_id": "h-harbor-q1"
+        },
+        {
+          "actual": [
+            "route-tunnel"
+          ],
+          "expected": [
+            "route-hill"
+          ],
+          "query_id": "h-stale-q1"
+        }
+      ],
+      "queries": 11
+    },
+    "S1": {
+      "abstentions": 0,
+      "accuracy_over_queries": 0.8181818181818182,
+      "compute_ops": 20,
+      "correct": 9,
+      "mismatches": [
+        {
+          "actual": [
+            "route-quay"
+          ],
+          "expected": [
+            "route-pier"
+          ],
+          "query_id": "h-harbor-q1"
+        },
+        {
+          "actual": [
+            "route-tunnel"
+          ],
+          "expected": [
+            "route-hill"
+          ],
+          "query_id": "h-stale-q1"
+        }
+      ],
+      "queries": 11
+    },
+    "S2": {
+      "abstentions": 0,
+      "accuracy_over_queries": 1.0,
+      "compute_ops": 70,
+      "correct": 11,
+      "mismatches": [],
+      "queries": 11
+    }
+  },
+  "prediction_rows": 33,
+  "query_count": 11,
+  "run": {
+    "arms": [
+      "S0",
+      "S1",
+      "S2"
+    ],
+    "code_sha256": "e9238670cbc542bc54a9e59b981713a92a8628ae7bee14249bddc1ebe061c1d2",
+    "config_sha256": "c2ba321fc2cd7fe4a79653a278e520c050f6e46601f9f2e4a25b4fd9d49c3232",
+    "data_streamed_one_record_at_a_time": true,
+    "episode_count": 4,
+    "future_input_records_parsed_before_step": false,
+    "input_sha256": "1c11345bdb8e3b3ec9a032684585e159543cb6192a2c96eebc282f07141395d7",
+    "model_calls": 0,
+    "oracle_opened": false,
+    "os_sandbox": false,
+    "prediction_count": 33,
+    "python_version": "3.11.15",
+    "runner_sha256": "a64809516e6356dc5e16966bf52e6c25a44869c2ca065ced1a22bbb82dbbeda9",
+    "split": "heldout"
+  },
+  "scope": "synthetic, rule-based relation-state prototype; not Praxis Loop/model evidence",
+  "split": "heldout"
+}

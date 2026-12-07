@@ -1,0 +1,43 @@
+{
+  "dev_attestation": {
+    "e02_dev_replay_verified": true,
+    "e02_heldout_evaluation_verified": true,
+    "e02_heldout_replay_verified": true,
+    "run_sha256": "774e1edbc1e9f676e3bab6b4cc3b1dfac2c73ead0209ab4b192e4a7a6d1886c6",
+    "summary_sha256": "a167beac88f62f960d2985552b5e54daa3731bca97a46c7c80e2151e282eb95f"
+  },
+  "file_hashes": {
+    "build_e03_data.py": "b93de9c65c6acba975a1994d3da18d7f4e53669421fdcbaabe9bb10b4c22488f",
+    "e02.py": "e9238670cbc542bc54a9e59b981713a92a8628ae7bee14249bddc1ebe061c1d2",
+    "e03.py": "25bc4bb18d3828ae631f17a113959da61dad46c6bec210d1ad9c22c1d53675a6",
+    "evaluate_e03.py": "2934774b38938b98a3cd905d19336eaf5895a309f1fa3e1828d603c29a67e5b2",
+    "freeze-e02.json": "ab00bf8252ae762123b01e1fd9c546d92bf9adbb4c14c316c9e600bd8b81e829",
+    "freeze_e03.py": "b7edb9ffdd104cf76b92314a5e2a0090574bdc5a63adab58ecc5cf6441aaa724",
+    "inputs/e02/config.json": "c2ba321fc2cd7fe4a79653a278e520c050f6e46601f9f2e4a25b4fd9d49c3232",
+    "inputs/e02/dev.jsonl": "383acbf0a700cd9425d54aa0fc75abc81fe2c73d989c06230bf1fbf6a71f7b80",
+    "inputs/e02/heldout.jsonl": "1c11345bdb8e3b3ec9a032684585e159543cb6192a2c96eebc282f07141395d7",
+    "inputs/e03/graph.json": "3b922350d2d7e28b641cc4a3bdde4bc279a6a96d24923eb0808436fdfb04745d",
+    "results/e02/dev-ledger.jsonl": "f49095d69c4e8ba2c9c37e29dd895225fa0b5a4f49539d9856695d5128533bc7",
+    "results/e02/dev-states.json": "c1061d25555a0f093b0e620aa1df9f7d4d6b6afa6e8428c8242f7d6f4d161cd2",
+    "results/e02/dev-summary.json": "1b2073560a2d42746e4f3462c3851d25faea41d824266ae5dd6f26b63eedd5b3",
+    "results/e02/dev.jsonl": "5bafb7de5228bc2a54eec7a8022688c5a3454ec7d8dfff23775c591b2cedfeda",
+    "results/e02/heldout-ledger.jsonl": "00eb434b160abed5066280f9160a9ed974362bf031c07612355f1e4dc2df6989",
+    "results/e02/heldout-states.json": "7fb69f049ca52c4c7455cff5b7cc0c06e7266333609964b4a73834e538c95dcc",
+    "results/e02/heldout-summary.json": "3caaf0a064569779e1ce57cb7fd263a26a3d86a91c832b7d8ea9f10ff601da31",
+    "results/e02/heldout.jsonl": "27186ddf1d77c0bf0611106400ba231733c3ae0539813241daff3bb86738c235",
+    "results/e03/dev-rule-ledger.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/e03/dev-summary.json": "a167beac88f62f960d2985552b5e54daa3731bca97a46c7c80e2151e282eb95f",
+    "results/e03/dev-windows.json": "b323879794758dbaaf7050ca160a8b5eaead4b033ba51bd92c6b5c331d4f412f",
+    "results/e03/dev.jsonl": "774e1edbc1e9f676e3bab6b4cc3b1dfac2c73ead0209ab4b192e4a7a6d1886c6",
+    "run_e03.py": "46ab4bb24f46f8d4f1f8f086fa4a3cb8fde09491e639b314e74deee5f5c45638",
+    "test_e03.py": "3e1f6faea5123ed930e7752b23a5b3983706e16fd66c0aa2c7bdb600215aa4a0"
+  },
+  "heldout_e02_ledger_included": true,
+  "model_calls": 0,
+  "oracle_access": "none; E03 generator/evaluator do not read a correctness oracle",
+  "os_sandbox": false,
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python_version": "3.11.15",
+  "schema": "PX-W50.1-E03-FREEZE-v1",
+  "stage": "dev-evaluated-heldout-frozen"
+}

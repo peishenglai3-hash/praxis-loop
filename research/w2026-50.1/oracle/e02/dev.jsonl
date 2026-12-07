@@ -1,0 +1,10 @@
+{"episode_id":"dev-route-cycle","expected_active_relation_ids":["route-east"],"query_id":"d-route-q0","scenario":"synthetic"}
+{"episode_id":"dev-route-cycle","expected_active_relation_ids":["route-west"],"query_id":"d-route-q1","scenario":"synthetic"}
+{"episode_id":"dev-route-cycle","expected_active_relation_ids":["route-east"],"query_id":"d-route-q2","scenario":"synthetic"}
+{"episode_id":"dev-false-feedback","expected_active_relation_ids":["route-main"],"query_id":"d-noise-q0","scenario":"synthetic"}
+{"episode_id":"dev-false-feedback","expected_active_relation_ids":["route-main"],"query_id":"d-noise-q2","scenario":"synthetic"}
+{"episode_id":"dev-false-feedback","expected_active_relation_ids":["route-main"],"query_id":"d-noise-q3","scenario":"synthetic"}
+{"episode_id":"dev-surface-conflict","expected_active_relation_ids":["service-route"],"query_id":"d-surface-q0","scenario":"synthetic"}
+{"episode_id":"dev-surface-conflict","expected_active_relation_ids":["service-route"],"query_id":"d-surface-q1","scenario":"synthetic"}
+{"episode_id":"dev-concurrent-conflict","expected_active_relation_ids":["cold-route"],"query_id":"d-cold-q0","scenario":"synthetic"}
+{"episode_id":"dev-concurrent-conflict","expected_active_relation_ids":["cold-route"],"query_id":"d-cold-q1","scenario":"synthetic"}

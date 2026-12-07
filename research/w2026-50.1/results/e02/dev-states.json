@@ -1,0 +1,145 @@
+{
+  "dev-concurrent-conflict": {
+    "base_state_hash": "adf4baf79f451f8b6db17df9d1b5430bbffbcbbbacba9f5c191637b0c256cd60",
+    "query_count": 2,
+    "s2_final_state": {
+      "cold-route": {
+        "confidence": 0.84,
+        "context": "cold-room",
+        "latest_observed_at": 1,
+        "predicate": "route",
+        "relation_id": "cold-route",
+        "source_ids": [
+          "cold-map-v1",
+          "sensor-alpha",
+          "sensor-beta"
+        ],
+        "status": "active",
+        "subject": "sample_transfer",
+        "value": "north cold-room passage",
+        "version": 2
+      }
+    },
+    "s2_final_state_hash": "0c71ea62683a02eed34bfde199f9a8dc3c311736c09085e733406a8ef921ec14",
+    "s2_ledger_event_count": 2
+  },
+  "dev-false-feedback": {
+    "base_state_hash": "3141bd643312f501267108fbd1b54f0482f46b921fe22f14c5d4b40f27b9d176",
+    "query_count": 3,
+    "s2_final_state": {
+      "route-alt": {
+        "confidence": 0.97,
+        "context": "north-depot",
+        "latest_observed_at": 3,
+        "predicate": "route",
+        "relation_id": "route-alt",
+        "source_ids": [
+          "depot-map-2",
+          "unverified-radio",
+          "same-radio-source",
+          "onsite-inspection"
+        ],
+        "status": "dormant",
+        "subject": "fragile_transfer",
+        "value": "covered side lane",
+        "version": 3
+      },
+      "route-main": {
+        "confidence": 0.97,
+        "context": "north-depot",
+        "latest_observed_at": 3,
+        "predicate": "route",
+        "relation_id": "route-main",
+        "source_ids": [
+          "depot-map-1",
+          "unverified-radio",
+          "same-radio-source",
+          "onsite-inspection"
+        ],
+        "status": "active",
+        "subject": "fragile_transfer",
+        "value": "main loading lane",
+        "version": 3
+      }
+    },
+    "s2_final_state_hash": "b466db8bd8eb83f8bdc7923069653d17a7f4392303bafb240fd6c9b00a239ddc",
+    "s2_ledger_event_count": 3
+  },
+  "dev-route-cycle": {
+    "base_state_hash": "2026cfa2d3c7d8c9b3778e9457ea70e961981c0ca56231bdc999b94af274a93f",
+    "query_count": 3,
+    "s2_final_state": {
+      "route-east": {
+        "confidence": 0.91,
+        "context": "yard",
+        "latest_observed_at": 2,
+        "predicate": "route",
+        "relation_id": "route-east",
+        "source_ids": [
+          "dispatch-map-1",
+          "dispatch-log-1",
+          "inspection-log-2"
+        ],
+        "status": "active",
+        "subject": "crate_delivery",
+        "value": "east bridge",
+        "version": 2
+      },
+      "route-west": {
+        "confidence": 0.91,
+        "context": "yard",
+        "latest_observed_at": 2,
+        "predicate": "route",
+        "relation_id": "route-west",
+        "source_ids": [
+          "dispatch-map-2",
+          "dispatch-log-1",
+          "inspection-log-2"
+        ],
+        "status": "dormant",
+        "subject": "crate_delivery",
+        "value": "west ramp",
+        "version": 2
+      }
+    },
+    "s2_final_state_hash": "d5073f3306c3a75fe037f2eaf48271cfe5ae9f4a95fc4840fd53860921341db5",
+    "s2_ledger_event_count": 2
+  },
+  "dev-surface-conflict": {
+    "base_state_hash": "de4a66807517a90e624226cbf318f084207cba8d7b5feb05f5872b0b4a32304d",
+    "query_count": 2,
+    "s2_final_state": {
+      "bridge-surface": {
+        "confidence": 0.95,
+        "context": "bridge-yard",
+        "latest_observed_at": 1,
+        "predicate": "surface",
+        "relation_id": "bridge-surface",
+        "source_ids": [
+          "facilities-plan",
+          "facilities-log"
+        ],
+        "status": "restricted",
+        "subject": "bridge",
+        "value": "coating lane",
+        "version": 1
+      },
+      "service-route": {
+        "confidence": 0.9,
+        "context": "bridge-yard",
+        "latest_observed_at": -1,
+        "predicate": "route",
+        "relation_id": "service-route",
+        "source_ids": [
+          "service-plan"
+        ],
+        "status": "active",
+        "subject": "sample_delivery",
+        "value": "service corridor",
+        "version": 0
+      }
+    },
+    "s2_final_state_hash": "f80632b71367606bc7e62890dc728b70450345f69946f8dd54888790852e3289",
+    "s2_ledger_event_count": 1
+  }
+}
